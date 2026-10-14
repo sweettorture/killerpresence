@@ -1,5 +1,4 @@
 
-<div align="center"><img src="https://images2.imgbox.com/93/2e/iNf8NbA9_o.gif">
-</div>
-
+<div align="center">
+  <img src="https://count.getloli.com/@meow?theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=0" alt=":name" />
 <div align="center">wip
