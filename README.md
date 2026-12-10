@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://i.postimg.cc/k5GSHH7g/la-wea-esta.png" />
+  <img src="https://imgh.in/host/f9m4w6" />
   
 <div align="center">
   <img src="https://count.getloli.com/@meow?theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=0" alt=":name" />
